@@ -1,2 +1,3 @@
 - [各クラスについて](各クラスについて)
+- [.pluginlist](.pluginlist)
 - [FAQ](FAQ)
