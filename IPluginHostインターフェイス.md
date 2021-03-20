@@ -1,7 +1,7 @@
 アプリケーションとプラグインの間でやりとりするためのメソッド、プロパティを提供します。
 
 ```C#
-public interface PluginHost
+public interface IPluginHost
 ```
 
 # 基本情報
