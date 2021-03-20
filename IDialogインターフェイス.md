@@ -52,8 +52,8 @@ public interface IDialog
 [ShowErrorDialog(string, bool)](IDialogインターフェイス#void-showerrordialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowWarningDialog(string, bool)](IDialogインターフェイス#void-showwarningdialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowInformationDialog(string, bool)](IDialogインターフェイス#void-showinformationdialogstring-text-bool-isbuttonenabled--true) メソッド、
-[ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-iscollectinginformation--false) メソッド、
-[ShowConfirmDialogAsync(string)](IDialogインターフェイス#void-showerrordialogstring-text) メソッド
+[ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-ishelpwanted--false) メソッド、
+[ShowConfirmDialogAsync(string)](IDialogインターフェイス#void-showconfirmdialogasyncstring-text) メソッド
 を使用し、これらのメソッドで実現できない場合のみこのメソッドを使用して下さい。
 
 ## void ShowErrorDialog(string text, bool isButtonEnabled = true);
@@ -93,14 +93,14 @@ await Task.Delay(1000); // 何らかの重い処理
 PluginHost.Dialog.Hide();
 ```
 
-## void ShowNotImplementedDialog(string text, bool isCollectingInformation = false);
+## void ShowNotImplementedDialog(string text, bool isHelpWanted = false);
 エラー ダイアログを表示します。
 
 ### パラメーター
 #### `text` string
 表示するテキスト。
 
-#### `isCollectingInformation ` bool
+#### `isHelpWanted ` bool
 この機能について、情報提供を受け付けているかを示す値。  
 `true` に設定すると「情報提供お待ちしております。」というメッセージが表示されます。
 
