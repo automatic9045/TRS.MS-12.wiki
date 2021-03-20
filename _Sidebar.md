@@ -5,6 +5,7 @@
 - [概要](概要)
 
 ### インターフェイス
+- [IPluginHost](IPluginHostインターフェイス)
 - [IPlugin](IPluginインターフェイス)
 - [ITicketPlugin](ITicketPluginインターフェイス)
 - [ITicketPluginExtension](ITicketPluginExtensionインターフェイス)
