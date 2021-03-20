@@ -2,11 +2,11 @@
 - [各プロジェクトについて](各プロジェクトについて)
 
 ## プラグイン
-### [インターフェイス](インターフェイス)
-- [IPlugin](IPlugin インターフェイス)
-- [ITicketPlugin](ITicketPlugin インターフェイス)
-- [ITicketPluginExtension](ITicketPluginExtension インターフェイス)
-- [IPrinterPlugin](IPrinterPlugin インターフェイス)
+### インターフェイス
+- [IPlugin](IPluginインターフェイス)
+- [ITicketPlugin](ITicketPluginインターフェイス)
+- [ITicketPluginExtension](ITicketPluginExtensionインターフェイス)
+- [IPrinterPlugin](IPrinterPluginインターフェイス)
 
 ### その他
 - [.pluginlist](.pluginlist)
