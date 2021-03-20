@@ -31,7 +31,7 @@ public interface IDialog
 [ShowWarningDialog(string, bool)](IDialogインターフェイス#void-showwarningdialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowInformationDialog(string, bool)](IDialogインターフェイス#void-showinformationdialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-iscollectinginformation--false) メソッド、
-[ShowConfirmDialogAsync(string)](IDialogインターフェイス#void-showerrordialogstring-text) メソッド
+[ShowConfirmDialogAsync(string)](IDialogインターフェイス#taskbool-showconfirmdialogasyncstring-text) メソッド
 を使用し、これらのメソッドで実現できない場合のみこのメソッドを使用して下さい。
 
 ## void Show(string text, string caption, bool isButtonEnabled = true);
@@ -53,7 +53,7 @@ public interface IDialog
 [ShowWarningDialog(string, bool)](IDialogインターフェイス#void-showwarningdialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowInformationDialog(string, bool)](IDialogインターフェイス#void-showinformationdialogstring-text-bool-isbuttonenabled--true) メソッド、
 [ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-ishelpwanted--false) メソッド、
-[ShowConfirmDialogAsync(string)](IDialogインターフェイス#void-showconfirmdialogasyncstring-text) メソッド
+[ShowConfirmDialogAsync(string)](IDialogインターフェイス#taskbool-showconfirmdialogasyncstring-text) メソッド
 を使用し、これらのメソッドで実現できない場合のみこのメソッドを使用して下さい。
 
 ## void ShowErrorDialog(string text, bool isButtonEnabled = true);
