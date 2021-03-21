@@ -1,4 +1,4 @@
-モードを指定します。
+[IPluginHost.ModeEnabledChanged](IPluginHostインターフェイス) イベントで、有効・無効が変更されたモードを指定します。
 
 ```C#
 public enum Mode
