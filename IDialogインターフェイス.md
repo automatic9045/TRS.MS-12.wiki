@@ -159,12 +159,18 @@ PluginHost.Dialog.Hide();
 #### `text` string
 表示するテキスト。
 
+### 備考
+パフォーマンスに僅かながら問題があるため、[ShowErrorDialog(string, bool)](IDialogインターフェイス#void-showerrordialogstring-text-bool-isbuttonenabled--true) メソッドを優先的に使用して下さい。
+
 ## Task ShowWarningDialogAsync(string text);
 確認ボタンを押すまで待機する警告ダイアログを表示します。
 
 ### パラメーター
 #### `text` string
 表示するテキスト。
+
+### 備考
+パフォーマンスに僅かながら問題があるため、[ShowWarningDialog(string, bool)](IDialogインターフェイス#void-showwarningdialogstring-text-bool-isbuttonenabled--true) メソッドを優先的に使用して下さい。
 
 ## Task ShowInformationDialogAsync(string text);
 確認ボタンを押すまで待機する情報ダイアログを表示します。
@@ -173,12 +179,18 @@ PluginHost.Dialog.Hide();
 #### `text` string
 表示するテキスト。
 
+### 備考
+パフォーマンスに僅かながら問題があるため、[ShowInformationDialog(string, bool)](IDialogインターフェイス#void-showinformationdialogstring-text-bool-isbuttonenabled--true) メソッドを優先的に使用して下さい。
+
 ## void ShowNotImplementedDialogAsync(string text, bool isHelpWanted = false);
 確認ボタンを押すまで待機する、未実装であることを示すダイアログを表示します。
 
 ### パラメーター
 #### `text` string
 表示するテキスト。
+
+### 備考
+パフォーマンスに僅かながら問題があるため、[ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-ishelpwanted--false) メソッドを優先的に使用して下さい。
 
 #### `isHelpWanted` bool
 この機能について、情報提供を受け付けているか。  
