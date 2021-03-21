@@ -19,7 +19,10 @@
 ### クラス
 - [TicketBase](TicketBase抽象クラス) (abstract)
 - [TicketInfo](TicketInfoクラス)
-- [PrintWidthes](PrintWidthes静的クラス) (static)
+
+### 列挙体・それに準じるクラス
+- [SendTypes](SendTypes列挙体)
+- [PrintWidthes](PrintWidthes静的クラス)（静的クラス）
 
 ### その他
 - [.pluginlist](.pluginlist)
