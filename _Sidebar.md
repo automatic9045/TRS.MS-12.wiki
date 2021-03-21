@@ -16,6 +16,10 @@
 - [ITicketPluginExtension](ITicketPluginExtensionインターフェイス)
 - [ISender](ISenderインターフェイス)
 
+### クラス
+- [TicketBase](TicketBase抽象クラス) (abstract)
+- [PrintWidthes](PrintWidthes静的クラス) (static)
+
 ### その他
 - [.pluginlist](.pluginlist)
 
