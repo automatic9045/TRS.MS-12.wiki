@@ -103,3 +103,10 @@ XML ファイルのパス。
 
 ## void GoToSideMenu();
 サイドメニューに画面を遷移します。
+
+# イベント
+## event [ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート) ModeEnabledChanged;
+各モードの有効・無効が変更されたときに発生します。
+
+### イベントの種類
+[ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート)
