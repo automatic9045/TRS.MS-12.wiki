@@ -189,12 +189,12 @@ PluginHost.Dialog.Hide();
 #### `text` string
 表示するテキスト。
 
-### 備考
-パフォーマンスに僅かながら問題があるため、[ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-ishelpwanted--false) メソッドを優先的に使用して下さい。
-
 #### `isHelpWanted` bool
 この機能について、情報提供を受け付けているか。  
 `true` に設定すると「情報提供お待ちしております。」というメッセージが表示されます。
+
+### 備考
+パフォーマンスに僅かながら問題があるため、[ShowNotImplementedDialog(string, bool)](IDialogインターフェイス#void-shownotimplementeddialogstring-text-bool-ishelpwanted--false) メソッドを優先的に使用して下さい。
 
 ## Task&lt;bool> ShowConfirmDialogAsync(string text);
 中止、確認の 2 つのボタンをもち、どちらかのボタンを押すまで待機するダイアログを表示します。
