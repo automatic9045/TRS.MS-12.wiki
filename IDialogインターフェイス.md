@@ -6,10 +6,57 @@ public interface IDialog
 
 # 基本情報
 **名前空間**　　　TRS.TMS12.Interfaces  
-**アセンブリ**　　MS-12.PluginHost.dll  
+**アセンブリ**　　MS-12.PluginHost.dll
+
+# Usage
+IDialog を実装したクラスのインスタンスは、IPlugin.PluginHost から取得することが出来ます。
+
+```C#
+// IPlugin を継承したインターフェイスを実装するクラスであれば、IPrinterPlugin でなくても使用可
+public class SamplePrinter : IPrinterPlugin
+{
+    public string PrinterName { get; } = "Sample Printer W58mm";
+    public int PrintWidth { get; } = PrintWidthes.Width58;
+
+    public IPluginHost PluginHost { get; set; }
+
+    public void Initialize(string printerName)
+    {
+    }
+
+    public void Dispose()
+    {
+    }
+
+    // 確認ダイアログで「確認」が押された場合のみ、券面を Bitmap 形式のファイルとして保存する
+    public async void Print(List<TicketBase> tickets, int issueingNumber, Action<int> onPrint, Action<Exception, int> onError)
+    {
+        if (!await PluginHost.Dialog.ShowConfirmDialogAsync("券面画像を保存しますか？")) return;
+
+        tickets.ForEach((t, i) =>
+        {
+            PluginHost.Dialog.ShowInformationDialog($"発券中\n\n{(i + 1)} / {tickets.Count}", false);
+
+            try
+            {
+                Directory.CreateDirectory($"Images");
+                t.Bitmap.Save($"Images\\{DateTime.Now.ToBinary()}.bmp", ImageFormat.Bmp);
+            }
+            catch (Exception ex)
+            {
+                onError(ex, i);
+            }
+
+            onPrint(i);
+        });
+
+        PluginHost.Dialog.ShowInformationDialog("発券が完了しました。");
+    }
+}
+```
 
 # メソッド
-## void Show(string text, string caption, ImageSource icon, bool isButtonEnabled  = true);
+## void Show(string text, string caption, ImageSource icon, bool isButtonEnabled = true);
 汎用的なダイアログを表示します。
 
 ### パラメーター
@@ -57,7 +104,7 @@ public interface IDialog
 を使用し、これらのメソッドで実現できない場合のみこのメソッドを使用して下さい。
 
 ## void ShowErrorDialog(string text, bool isButtonEnabled = true);
-エラー ダイアログを表示します。
+エラーダイアログを表示します。
 
 ### パラメーター
 #### `text` string
@@ -94,18 +141,50 @@ PluginHost.Dialog.Hide();
 ```
 
 ## void ShowNotImplementedDialog(string text, bool isHelpWanted = false);
-エラー ダイアログを表示します。
+未実装であることを示すダイアログを表示します。
 
 ### パラメーター
 #### `text` string
 表示するテキスト。
 
-#### `isHelpWanted ` bool
-この機能について、情報提供を受け付けているかを示す値。  
+#### `isHelpWanted` bool
+この機能について、情報提供を受け付けているか。  
+`true` に設定すると「情報提供お待ちしております。」というメッセージが表示されます。
+
+## Task ShowErrorDialogAsync(string text);
+確認ボタンを押すまで待機するエラーダイアログを表示します。
+
+### パラメーター
+#### `text` string
+表示するテキスト。
+
+## Task ShowWarningDialogAsync(string text);
+確認ボタンを押すまで待機する警告ダイアログを表示します。
+
+### パラメーター
+#### `text` string
+表示するテキスト。
+
+## Task ShowInformationDialogAsync(string text);
+確認ボタンを押すまで待機する情報ダイアログを表示します。
+
+### パラメーター
+#### `text` string
+表示するテキスト。
+
+## void ShowNotImplementedDialogAsync(string text, bool isHelpWanted = false);
+確認ボタンを押すまで待機する、未実装であることを示すダイアログを表示します。
+
+### パラメーター
+#### `text` string
+表示するテキスト。
+
+#### `isHelpWanted` bool
+この機能について、情報提供を受け付けているか。  
 `true` に設定すると「情報提供お待ちしております。」というメッセージが表示されます。
 
 ## Task&lt;bool> ShowConfirmDialogAsync(string text);
-中止、確認の 2 つの選択肢をもつダイアログを表示します。このメソッドは待機可能です。
+中止、確認の 2 つのボタンをもち、どちらかのボタンを押すまで待機するダイアログを表示します。
 
 ### パラメーター
 #### `text` string
