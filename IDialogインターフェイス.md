@@ -30,7 +30,7 @@ public class SamplePrinter : IPrinterPlugin
 
     // 確認ダイアログで「確認」が押された場合のみ、券面を Bitmap 形式のファイルとして保存する
     // 注意：実際にプラグインを開発する時は、このサンプルのようにむやみにダイアログを表示させることはしないで下さい。
-    public async void Print(List<TicketBase> tickets, int issueingNumber, Action<int> onPrint, Action<Exception, int> onError)
+    public async void Print(List<TicketBase> tickets, int issuingNumber, Action<int> onPrint, Action<Exception, int> onError)
     {
         if (!await PluginHost.Dialog.ShowConfirmDialogAsync("券面画像を保存しますか？")) return;
 
@@ -41,7 +41,7 @@ public class SamplePrinter : IPrinterPlugin
             try
             {
                 Directory.CreateDirectory($"Images");
-                t.Bitmap.Save($"Images\\{DateTime.Now.ToBinary()}.bmp", ImageFormat.Bmp);
+                t.Bitmap.Save($"Images\\{issuingNumber}-{(i + 1)}.bmp", ImageFormat.Bmp);
             }
             catch (Exception ex)
             {
