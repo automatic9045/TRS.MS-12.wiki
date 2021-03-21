@@ -21,7 +21,9 @@
 - [TicketInfo](TicketInfoクラス)
 
 ### 列挙体・それに準じるクラス
-- [SendTypes](SendTypes列挙体)
+- [SendTypes](SendTypes列挙型)
+- [SendResultType](SendResultType列挙型)
+- [Mode](Mode列挙型)
 - [PrintWidthes](PrintWidthes静的クラス)（静的クラス）
 
 ### その他
