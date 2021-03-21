@@ -9,7 +9,7 @@ public interface IDialog
 **アセンブリ**　　MS-12.PluginHost.dll
 
 # Usage
-IDialog を実装したクラスのインスタンスは、[IPlugin](IPluginインターフェイス).PluginHost から取得することが出来ます。
+IDialog を実装したクラスのインスタンスは、[IPlugin.PluginHost](IPluginインターフェイス#ipluginhost-pluginhost--get-set-) から取得することが出来ます。
 
 ```C#
 // IPlugin を継承したインターフェイスを実装するクラスであれば、IPrinterPlugin でなくても使用可
