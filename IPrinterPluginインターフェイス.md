@@ -13,7 +13,8 @@ public interface IPrinterPlugin : IPlugin
 この券種の名称を取得します。
 
 ## int PrintWidth { get; }
-このプリンターで印刷可能な紙幅を取得します。
+このプリンターで印刷可能な紙幅 [mm] を取得します。  
+このプロパティの設定には、[PrintWidthes](PrintWidthes静的クラス) のメンバー定数を利用すると便利です。
 
 # メソッド
 ## void Initialize(string printerName);
