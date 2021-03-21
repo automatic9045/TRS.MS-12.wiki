@@ -18,6 +18,7 @@
 
 ### クラス
 - [TicketBase](TicketBase抽象クラス) (abstract)
+- [TicketInfo](TicketInfoクラス)
 - [PrintWidthes](PrintWidthes静的クラス) (static)
 
 ### その他
