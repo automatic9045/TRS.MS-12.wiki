@@ -7,6 +7,7 @@ public static class PrintWidthes
 # 基本情報
 **名前空間**　　　TRS.TMS12.Interfaces  
 **アセンブリ**　　MS-12.PluginHost.dll
+**継承**　　　　　Object → PrintWidthes
 
 # Usage
 [IPrinterPlugin.PrintWidth](IPrinterPluginインターフェイス#int-printwidth--get-) プロパティの設定に利用すると便利です。
