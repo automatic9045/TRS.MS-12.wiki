@@ -35,7 +35,7 @@ App.xml で設定されたプリンター名。
 印刷対象の [TicketBase](TicketBase抽象クラス) のリスト。
 
 #### `issuingNumber` int
-各発行毎に附番されるユニークな番号。
+発券番号。
 
 #### `onPrint` Action<int>
 [TicketBase](TicketBase抽象クラス) の印刷が完了する毎に呼び出すアクション。  
