@@ -26,6 +26,7 @@
 ### クラス
 - [TicketBase](TicketBase抽象クラス)（抽象）
 - [TicketInfo](TicketInfoクラス)
+- [KeyTab](KeyTabクラス)
 
 ### 列挙型・それに準じるクラス
 - [SendTypes](SendTypes列挙型)
