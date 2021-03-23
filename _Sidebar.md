@@ -23,7 +23,7 @@
 - [TicketBase](TicketBase抽象クラス)（抽象）
 - [TicketInfo](TicketInfoクラス)
 
-### 列挙体・それに準じるクラス
+### 列挙型・それに準じるクラス
 - [SendTypes](SendTypes列挙型)
 - [SendResultType](SendResultType列挙型)
 - [Mode](Mode列挙型)
