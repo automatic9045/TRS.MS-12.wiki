@@ -1,5 +1,9 @@
 # Users' Wiki
-準備中
+- [インストール方法](インストール方法)
+
+## おまけ（別サイト）
+- [レシートプリンターで券を印刷する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/posprinter.html)
+- [タッチパネルディスプレイを使用する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/monitor.html)
 
 # Developers' Wiki
 - [各プロジェクトについて](各プロジェクトについて)
