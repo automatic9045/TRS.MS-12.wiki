@@ -20,7 +20,7 @@
 - [ISender](ISenderインターフェイス)
 
 ### クラス
-- [TicketBase](TicketBase抽象クラス) (abstract)
+- [TicketBase](TicketBase抽象クラス)（抽象）
 - [TicketInfo](TicketInfoクラス)
 
 ### 列挙体・それに準じるクラス
