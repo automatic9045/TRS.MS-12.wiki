@@ -1,4 +1,4 @@
-発信結果の種別を指定します。
+回答の種別を指定します。
 
 ```C#
 public enum SendResultType
