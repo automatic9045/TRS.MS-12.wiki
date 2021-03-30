@@ -1,7 +1,7 @@
 予約発券可能な回答を表すクラスです。
 
 ```C#
-public class IssuableSendResult : SendResult
+public class IssueReservableSendResult : SendResult
 ```
 
 # 基本情報
