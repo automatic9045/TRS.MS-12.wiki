@@ -53,7 +53,7 @@ sendResult.Message = "一括一件開始しました";
 #### `isFullScreen` bool
 回答を全画面で表示するか。
 
-## List<[TicketBase](TicketBase抽象クラス)> CreateTickets(int issueNumber, int countStartNumber) => createTicketsFunc(issueNumber, countStartNumber);
+## List<[TicketBase](TicketBase抽象クラス)> CreateTickets(int issueNumber, int countStartNumber);
 コンストラクタで指定した処理を実行し、発券する [TicketBase](TicketBase抽象クラス) のリストを作成します。
 
 ### パラメーター
