@@ -24,11 +24,35 @@ public interface IPluginHost
 ## bool IsOneTimeMode { get; set; }
 現在一件操作中であるかを取得・設定します。
 
+## bool IsTestMode { get; set; }
+現在営業試験中であるかを取得・設定します。
+
+## [SendTypes](SendTypes列挙型)? SendType { get; set; }
+現在の操作種別を取得・設定します。
+
+### 備考
+`null` を設定すると、3 連トグルボタンのいずれも押されていない状態になります。
+
+![nullを設定したときのイメージ](https://user-images.githubusercontent.com/67314487/111865756-3c101800-89ac-11eb-9ba6-e38064fafa84.png)
+
 ## List<List<[TicketInfo](TicketInfoクラス)>> AllSentTickets { get; }
 アプリケーションを起動してからこれまでに発信された全ての [TicketBase](TicketBase抽象クラス) の [TicketInfo](TicketInfoクラス) のリストを取得します。
 
-## List<[TicketBase](TicketBase抽象クラス)> ReservedTickets { get; }
-一括一件操作において予約され、まだ発券されていない [TicketBase](TicketBase抽象クラス) のリストを取得します。
+## List<[IssueReservableSendResult](IssueReservableSendResultクラス)> ReservedTickets { get; }
+一括一件操作において予約され、まだ発券されていない [IssueReservableSendResult](IssueReservableSendResultクラス) のリストを取得します。
+
+# イベント
+## event [ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート) ModeEnabledChanged;
+各モードの有効・無効が変更されたときに発生します。
+
+### イベントの種類
+[ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート)
+
+## event [SendTypeChangedEventHandler](SendTypeChangedEventHandlerデリゲート) SendTypeChanged;
+操作種別が変更されたときに発生します。
+
+### イベントの種類
+[SendTypeChangedEventHandler](SendTypeChangedEventHandlerデリゲート)
 
 # メソッド
 ## void ThrowError(string text, string caption);
@@ -74,7 +98,7 @@ public interface IPluginHost
 ### 備考
 - 実行中に情報を表示させるには [IDialog.ShowInformation(string, bool)](IDialogインターフェイス) メソッドを使用して下さい。
 
-## [KeyTab](KeyTabクラス) GetKeyLayoutFromFile(string path, int keyCount = 60);
+## [KeyTab](KeyTabクラス) CreateKeyTabFromFile(string path, int keyCount = 60);
 キーレイアウトを表現する List<[KeyInfo](KeyInfoクラス)> を XML ファイルから生成します。
 
 ### パラメーター
@@ -89,24 +113,5 @@ XML ファイルのパス。
 
 キーレイアウトを表現する List<[KeyInfo](KeyInfoクラス)>。
 
-## void ChangeSendType([SendTypes](SendTypes列挙体)? sendType);
-操作種別（発売・予約・照会）を切り替えます。
-
-### パラメーター
-#### `sendType` [SendTypes](SendTypes列挙体)
-新しい [SendTypes](SendTypes列挙体)。
-
-### 備考
-`sendType` に `null` を指定すると、3 連トグルボタンのいずれも押されていない状態になります。
-
-![sendTypeにnullを指定したときのイメージ](https://user-images.githubusercontent.com/67314487/111865756-3c101800-89ac-11eb-9ba6-e38064fafa84.png)
-
 ## void GoToSideMenu();
 サイドメニューに画面を遷移します。
-
-# イベント
-## event [ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート) ModeEnabledChanged;
-各モードの有効・無効が変更されたときに発生します。
-
-### イベントの種類
-[ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート)
