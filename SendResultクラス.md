@@ -1,4 +1,4 @@
-発信に対応する回答を表すクラスです。
+回答を表すクラスです。
 
 ```C#
 public class SendResult
