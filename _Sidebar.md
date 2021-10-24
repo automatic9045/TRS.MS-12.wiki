@@ -1,6 +1,12 @@
 # Users' Wiki
 - [インストール方法](インストール方法)
 
+## 設定
+### 基本設定
+- [アプリケーション設定（App.xml）](アプリケーション設定（App.xml）)
+- [端末名設定（Terminal.xml）](端末名設定（Terminal.xml）)
+- [メニュー参照先設定（MenuLayoutSources.xml）](メニュー参照先設定（MenuLayoutSources.xml）)
+
 ## おまけ（別サイト）
 - [レシートプリンターで券を印刷する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/posprinter.html)
 - [タッチパネルディスプレイを使用する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/monitor.html)
@@ -12,6 +18,10 @@
 ### インターフェイス
 - [IPluginHost](IPluginHostインターフェイス)
 - [IDialog](IDialogインターフェイス)
+
+### デリケート
+- [ModeEnabledChangedEventHandler](ModeEnabledChangedEventHandlerデリゲート)
+- [SendTypeChangedEventHandler](SendTypeChangedEventHandlerデリゲート)
 
 ## プラグイン
 - [概要](概要)
