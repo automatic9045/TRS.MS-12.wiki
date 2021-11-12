@@ -7,6 +7,19 @@
 - [端末名設定（Terminal.xml）](端末名設定（Terminal.xml）)
 - [メニュー参照先設定（MenuLayoutSources.xml）](メニュー参照先設定（MenuLayoutSources.xml）)
 
+## 要求画面解説
+メニュー画面及びその他機能については[マルス端末研究](https://automatic9045.github.io/contents/mars/)（別サイト）も合わせてご参照下さい。
+
+### 整理券
+- [整理券](要求画面：整理券)
+- [整理券控除](要求画面：整理券控除)
+
+### 入場券
+- [入場券](要求画面：入場券)
+
+### その他
+- [一括発券](要求画面：一括発券)
+
 ## おまけ（別サイト）
 - [レシートプリンターで券を印刷する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/posprinter.html)
 - [タッチパネルディスプレイを使用する](https://automatic9045.github.io/contents/software/TRS.MS-12/tips/monitor.html)
